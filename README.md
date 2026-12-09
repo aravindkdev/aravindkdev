@@ -22,6 +22,19 @@ From backend architecture and identity management to automated delivery pipeline
 | **Frontend** | TypeScript · React · Next.js |
 | **Data** | PostgreSQL · SQL Server · DynamoDB |
 
+
+### 🚀 Selected Engineering Work
+
+| Project | Engineering Focus |
+|---|---|
+| [JDMatchR — AI Backend](https://github.com/aravindkdev/jdmatchr-core) | Java · Spring Boot · AI Integration · PostgreSQL |
+| [BudgetFlo](https://github.com/aravindkdev/budgetflo-platform) | Full-Stack Engineering · Next.js · TypeScript · Firestore |
+| [Tweezak](https://github.com/aravindkdev/social-media-app-v3) | Social Networking · Express · MongoDB |
+| [Food Delivery Microservices](https://github.com/aravindkdev/food-delivery-microservices-v2) | Distributed Systems · Event-Driven Architecture · Kubernetes |
+| [CI/CD Engineering](https://github.com/aravindkdev/cicd-gha-docker) | GitHub Actions · Docker · Trivy |
+
+---
+
 ### 🔐 Engineering Principles
 
 `Zero Trust` · `Least Privilege` · `Secure SDLC` · `Automation First` · `Observability` · `Reliability` · `Scalability`
